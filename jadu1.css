@@ -1,0 +1,63 @@
+h1 {
+            color: red;
+            font-size: 50px;
+        }
+        
+        h2 {
+            color: limegreen;
+            font-style: italic;
+            font-size: 40px;
+        }
+        
+        hr {
+            margin: 20px 0;
+        }
+        
+        ol {
+            font-size: 28px;
+            line-height: 1.5;
+        }
+        
+        .highlight {
+            background: yellow;
+            font-weight: bold;
+        }
+        
+        .strike {
+            text-decoration: line-through;
+        }
+        
+        .underline {
+            text-decoration: underline;
+            font-style: italic;
+        }
+        
+        .red-heading {
+            color: red;
+            font-size: 50px;
+            font-weight: bold;
+        }
+        
+        ul {
+            color: brown;
+            font-size: 28px;
+            letter-spacing: 5px;
+        }
+        
+        .para {
+            color: #b67c7c;
+            font-size: 24px;
+        }
+        
+        .italic {
+            font-style: italic;
+            color: brown;
+            font-size: 30px;
+        }
+        
+        a {
+            background: yellow;
+            color: blue;
+            font-size: 30px;
+            text-decoration: none;
+        }
